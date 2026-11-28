@@ -15,7 +15,7 @@ kill_timeout = 150
   # Comma-separated owner/repo or owner/* entries that may use REVIEWPILOT_API_KEY. Every repo
   # of these accounts with the App installed is reviewed on it, new ones included. Any other
   # repo needs its own sealed key, so nobody else can spend this one. Empty: every repo.
-  REPOS = "rafay99-epic/*,manzileducation/*"
+  REPOS = "rafay99-epic/*,manzileducation/*,SyntaxLabTechnology/*"
 
 [http_service]
   internal_port = 8080
